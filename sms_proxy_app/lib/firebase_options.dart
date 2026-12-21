@@ -36,10 +36,7 @@ class DefaultFirebaseOptions {
           'you can reconfigure this by running the FlutterFire CLI again.',
         );
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -53,11 +50,19 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIdasdasdasddasdrklTRXRch0OspR5W0QTdasdsalx8',
-    appId: '1:967859530138:android:3445a7dasadasdw4e501e3',
-    messagingSenderId: '967859530138',
-    projectId: 'app-proxy-sms',
-    databaseURL: 'https://proxy-default-rtdb.firebaseio.com',
-    storageBucket: 'app-proxy-sms.firebasestorage.app',
+    apiKey: 'AIzaSyBqp3ng1q5WV391BhXxXJVy7HHj6pY3A4s',
+    appId: '1:686994609007:android:8e5de9e9efd3fbe5560e9a',
+    messagingSenderId: '686994609007',
+    projectId: 'sms-proxy-app-ahmed-new',
+    storageBucket: 'sms-proxy-app-ahmed-new.firebasestorage.app',
+  );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyDKHZklnUE20h1kzS7D7f_fIQMdIYjxGJo',
+    appId: '1:686994609007:web:4dbe7e7a14cb8334560e9a',
+    messagingSenderId: '686994609007',
+    projectId: 'sms-proxy-app-ahmed-new',
+    authDomain: 'sms-proxy-app-ahmed-new.firebaseapp.com',
+    storageBucket: 'sms-proxy-app-ahmed-new.firebasestorage.app',
   );
 }
